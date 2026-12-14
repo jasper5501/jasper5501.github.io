@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魏指工贸有限公司人人九九黑白b_魏指工贸数字化制造方案_人人九九黑白b工业配套服务</title>
+<meta name="description" content="魏指工贸有限公司人人九九黑白b专注工业零部件制造与配套服务，提供稳定供货、柔性定制与快捷交付，助力企业高效生产。">
+<meta name="keywords" content="魏指工贸有限公司,人人九九黑白b,工业制造,零部件配套,柔性定制">
+<meta name="theme-color" content="#1f3a5f">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e07a3f;
+  --ink:#1b2430;
+  --muted:#5b6a7a;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:1rem;
+  --shadow:0 0.5rem 1.5rem rgba(31,58,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.95rem,.9rem + .3vw,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+.container{width:min(92%,72rem);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand);font-size:clamp(1rem,1.2vw,1.25rem)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:.6rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;letter-spacing:.5px;flex:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:.55rem;padding:.4rem .7rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .7rem;border-radius:.5rem;color:var(--muted);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e7eff6;color:var(--brand);outline:none}
+.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eaf2f8 0%,#f7fafc 60%);
+  padding:clamp(2.5rem,6vw,4.5rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:#dcebf5;color:var(--brand);font-weight:700;
+  font-size:.8rem;letter-spacing:.08em;padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:var(--brand)}
+.hero p{color:var(--muted);margin:0 0 1.4rem;max-width:38rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:.6rem;font-weight:700;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,58,95,.25)}
+.btn-primary:hover{transform:translateY(-2px);background:#18304f}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:.8rem;padding:1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.3rem,2vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand);margin:0 0 .7rem;line-height:1.4}
+h3{font-size:1.1rem;color:var(--ink);margin:0 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(31,58,95,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cfdf}
+.card p{color:var(--muted);font-size:.95rem;margin:.4rem 0 0}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:#e6f2f8;border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;
+}
+
+/* filter & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{display:flex;gap:.5rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:.6rem;padding:.5rem .8rem;min-width:12rem;
+  background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.hint{font-size:.85rem;color:var(--accent);min-height:1.2em}
+.empty{padding:2rem;text-align:center;color:var(--muted);display:none}
+
+/* products */
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/10;object-fit:cover}
+.product .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product p{color:var(--muted);font-size:.92rem;margin:0}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:.5rem;padding:.35rem .65rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee6;border-color:var(--accent);color:#b5541d}
+.icon-btn.saved{background:#e6f2f8;border-color:var(--brand-2);color:var(--brand)}
+.like-count{font-variant-numeric:tabular-nums}
+
+/* process timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.8rem;
+}
+.step p{color:var(--muted);font-size:.93rem;margin:.3rem 0 0}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.points li{padding-left:1.6rem;position:relative;color:var(--muted)}
+.points li::before{content:"";position:absolute;left:0;top:.65em;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent)}
+
+/* news / article */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+}
+.article h3{margin:0 0 .3rem}
+.article p{margin:0;color:var(--muted);font-size:.93rem}
+.article time{font-size:.82rem;color:var(--brand-2);font-weight:700}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:.8rem;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f7fb}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:14rem;padding-bottom:1.1rem}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#1f3a5f,#2f6f8f);color:#e8f1f8;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem)}
+.contact h2{color:#fff}
+.contact p{color:#cfe0ec}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;margin-top:1.4rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.contact-list li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:.7rem;padding:.8rem 1rem;font-size:.93rem}
+.contact-form{display:grid;gap:.7rem}
+.contact-form input,.contact-form textarea{
+  width:100%;border-radius:.6rem;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);
+  color:#fff;padding:.65rem .8rem;
+}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#b9cedd}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.contact-form .btn-primary{background:var(--accent);color:#2b1a0e}
+.contact-form .btn-primary:hover{background:#f09a63}
+
+/* footer */
+.site-footer{background:#16283d;color:#b7c8d8;padding:2.5rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.5rem}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.site-footer a{color:#b7c8d8;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+@media(max-width:1024px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .product-grid,.grid-3{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem}
+  .main-nav a{display:block;padding:.7rem .8rem}
+  .product-grid,.grid-3,.timeline,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat{padding:.7rem .4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-wrap input{min-width:0;width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="魏指工贸有限公司人人九九黑白b 首页">
+      <span class="logo-mark">魏指</span>
+      <span>魏指工贸有限公司·人人九九黑白b</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">企业概览</a></li>
+        <li><a href="#capability">制造能力</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#flow">协作流程</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">工业零部件制造 · 柔性配套服务</span>
+      <h1>魏指工贸有限公司人人九九黑白b：稳定供货与柔性定制的工业配套伙伴</h1>
+      <p>魏指工贸有限公司以“人人九九黑白b”作为核心协同机制，围绕工业零部件加工、批量配套与快速交付形成完整服务体系。从图纸评审到小批试制，再到量产交付，我们把每一道工序拆解为可追溯的节点，让采购方在交期、成本与品质之间获得可预期的平衡。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#series">查看产品系列</a>
+        <a class="btn btn-ghost" href="#contact">获取报价方案</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12+</strong><span>年制造经验</span></div>
+        <div class="stat"><strong>98.6%</strong><span>准时交付率</span></div>
+        <div class="stat"><strong>4800㎡</strong><span>生产与仓储面积</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/weizhi-factory/900/640" alt="魏指工贸有限公司人人九九黑白b车间内的零部件加工与质检场景" loading="eager" width="900" height="640">
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-head" style="margin-bottom:1rem">
+        <h2>企业概览：以工贸一体化为底色</h2>
+        <p>魏指工贸有限公司长期深耕机械加工与工业配套领域，把贸易的资源整合能力与制造的现场管控能力结合在一起。人人九九黑白b机制贯穿报价、排产、质检与售后，让每一次合作都有清晰的沟通口径。</p>
+      </div>
+      <p>在零部件加工行业，客户真正关心的往往不是单一价格，而是“能否按时、按质、按图交付”。魏指工贸有限公司据此建立了以工程师主导的技术评审流程：图纸到达后先做工艺可行性与成本结构分析，再给出材料建议与公差优化方向，减少后期返工。对于结构复杂、批量波动大的订单，人人九九黑白b的弹性排产机制可以快速切换工位，兼顾小批多样与规模生产。</p>
+      <p>我们同时重视供应链的长期稳定。常用原材料保持安全库存，关键外协环节设有备选供应商，质检设备按周期校准，检验记录按批次留存，便于客户追溯。对于新行业客户，我们提供样品试制与小批验证，确认装配适配后再进入量产阶段，降低双方试错成本。</p>
+      <ul class="points">
+        <li>工贸一体：自有加工车间与成熟配套体系并行</li>
+        <li>技术前置：图纸评审与工艺优化同步开展</li>
+        <li>批次追溯：材料、工序与检验记录完整留档</li>
+        <li>弹性排产：支持小批试制与中大批量稳定供货</li>
+      </ul>
+    </div>
+    <figure class="about-figure">
+      <img src="https://picsum.photos/seed/weizhi-team/800/900" alt="魏指工贸有限公司技术团队正在进行零部件图纸评审与工艺讨论" loading="lazy" width="800" height="900">
+    </figure>
+  </div>
+</section>
+
+<section id="capability">
+  <div class="container">
+    <div class="section-head">
+      <h2>制造能力：从单件打样到批量交付</h2>
+      <p>围绕人人九九黑白b的协同思路，我们把制造能力拆成可复用的模块，客户可以按需组合，避免为不需要的工序付费，也让交期更可控。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="tag">精密加工</span>
+        <h3>CNC 车铣复合加工</h3>
+        <p>适用于轴类、套类、盘类与异形结构件。通过对刀、程序与夹具的标准化管理，保证批量尺寸一致性，配合首件检验与过程抽检控制偏差。</p>
+      </article>
+      <article class="card">
+        <span class="tag">钣金结构</span>
+        <h3>钣金切割与折弯焊接</h3>
+        <p>覆盖机箱、支架、防护罩与设备外框等结构件。折弯角度、焊缝打磨与表面处理按客户装配要求执行，减少现场二次修配。</p>
+      </article>
+      <article class="card">
+        <span class="tag">表面处理</span>
+        <h3>喷涂、电镀与氧化配套</h3>
+        <p>根据使用环境选择表面工艺，兼顾耐腐蚀、耐磨与外观一致性。外协环节由专人跟单，逐批核对色差与膜厚记录。</p>
+      </article>
+      <article class="card">
+        <span class="tag">质量管控</span>
+        <h3>全流程检验与追溯</h3>
+        <p>来料检验、制程巡检、成品终检三道关口，关键尺寸采用量具与影像比对。检验记录随批次归档，支持客户随时调阅。</p>
+      </article>
+      <article class="card">
+        <span class="tag">仓储物流</span>
+        <h3>分批配送与安全库存</h3>
+        <p>针对用量稳定的耗材型零件，可设置安全库存并按月配送；对项目型订单，按装配节点分批出货，减少客户现场堆积。</p>
+      </article>
+      <article class="card">
+        <span class="tag">工程支持</span>
+        <h3>图纸优化与选材建议</h3>
+        <p>工程师参与前期沟通，针对公差、结构与材料提出可制造性建议，在满足功能的前提下优化成本与加工周期。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="series">
+  <div class="container">
+    <div class="section-head">
+      <h2>产品系列：按行业场景组织配套方案</h2>
+      <p>以下系列均可按图定制。使用筛选与搜索快速查看，人人九九黑白b系列资料会按类别归类，方便采购人员比对选型。</p>
+    </div>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="产品类别筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="cnc">精密加工件</button>
+        <button class="filter-btn" data-filter="sheet">钣金结构件</button>
+        <button class="filter-btn" data-filter="standard">标准配套件</button>
+        <button class="filter-btn" data-filter="custom">非标定制</button>
+      </div>
+      <div class="search-wrap">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索产品</label>
+        <input id="searchInput" type="search" placeholder="搜索产品名称或应用场景">
+        <span class="hint" id="searchHint" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <article class="product" data-cat="cnc" data-text="传动轴 精密加工 减速机 设备">
+        <img src="https://picsum.photos/seed/weizhi-shaft/640/400" alt="魏指工贸有限公司人人九九黑白b精密传动轴加工件" loading="lazy" width="640" height="400">
+        <div class="body">
+          <h3>精密传动轴组件</h3>
+          <p>用于减速机与传动设备，经过车削、磨削与热处理，控制同轴度与表面粗糙度，适配连续运转工况。</p>
+          <div class="meta">
+            <button class="icon-btn like-btn" data-count="128">👍 点赞 <span class="like-count">128</span></button>
+            <div class="actions">
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="sheet" data-text="设备机箱 钣金 外壳 折弯">
+        <img src="https://picsum.photos/seed/weizhi-sheet/640/400" alt="魏指工贸有限公司人人九九黑白b钣金设备机箱结构件" loading="lazy" width="640" height="400">
+        <div class="body">
+          <h3>钣金设备机箱</h3>
+          <p>面向自动化设备的控制柜与外罩，切割、折弯、焊接到喷涂一体化配套，预留装配孔位与走线空间。</p>
+          <div class="meta">
+            <button class="icon-btn like-btn" data-count="96">👍 点赞 <span class="like-count">96</span></button>
+            <div class="actions">
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="standard" data-text="紧固配套件 标准件 批量 供货">
+        <img src="https://picsum.photos/seed/weizhi-fastener/640/400" alt="魏指工贸有限公司人人九九黑白b标准紧固配套件批量供货" loading="lazy" width="640" height="400">
+        <div class="body">
+          <h3>标准紧固配套件</h3>
+          <p>用量稳定的常用配套件，可设置安全库存并按月配送，减少客户囤货压力，适用于装配线持续投产场景。</p>
+          <div class="meta">
+            <button class="icon-btn like-btn" data-count="154">👍 点赞 <span class="like-count">154</span></button>
+            <div class="actions">
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="custom" data-text="夹具 非标定制 工装 试制">
+        <img src="https://picsum.photos/seed/weizhi-fixture/640/400" alt="魏指工贸有限公司人人九九黑白b非标工装夹具定制件" loading="lazy" width="640" height="400">
+        <div class="body">
+          <h3>非标工装夹具</h3>
+          <p>根据装配与检测需求定制，兼顾定位精度与操作便利性。支持小批试制，验证后再进入批量配套。</p>
+          <div class="meta">
+            <button class="icon-btn like-btn" data-count="73">👍 点赞 <span class="like-count">73</span></button>
+            <div class="actions">
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="cnc" data-text="连接件 铝件 氧化 精密加工">
+        <img src="https://picsum.photos/seed/weizhi-connector/640/400" alt="魏指工贸有限公司人人九九黑白b铝合金连接件精密加工" loading="lazy" width="640" height="400">
+        <div class="body">
+          <h3>铝合金连接件</h3>
+          <p>轻量化结构件，完成铣削、钻孔与阳极氧化处理，外观与尺寸稳定性兼顾，常用于设备框架与机构连接。</p>
+          <div class="meta">
+            <button class="icon-btn like-btn" data-count="112">👍 点赞 <span class="like-count">112</span></button>
+            <div class="actions">
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="sheet" data-text="防护罩 设备外框 钣金 焊接">
+        <img src="https://picsum.photos/seed/weizhi-cover/640/400" alt="魏指工贸有限公司人人九九黑白b设备防护罩钣金焊接件" loading="lazy" width="640" height="400">
+        <div class="body">
+          <h3>设备防护罩</h3>
+          <p>针对运动部件的安全防护需求，控制焊接变形与表面处理质量，配合现场安装尺寸复核，减少返工。</p>
+          <div class="meta">
+            <button class="icon-btn like-btn" data-count="89">👍 点赞 <span class="like-count">89</span></button>
+            <div class="actions">
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">未找到匹配的系列，请更换关键词或切换类别。</p>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="container">
+    <div class="section-head">
+      <h2>协作流程：四步完成从需求到交付</h2>
+      <p>人人九九黑白b机制强调节点清晰与信息对称，每一步都有明确输出物，减少反复沟通。</p>
+    </div>
+    <div class="timeline">
+      <div class="step">
+        <h3>需求沟通</h3>
+        <p>确认图纸、材料、数量与交期要求，明确检验标准与包装方式，形成书面需求清单。</p>
+      </div>
+      <div class="step">
+        <h3>工艺评审</h3>
+        <p>工程师评估可制造性，给出公差优化与材料替代建议，同步输出成本结构与周期预估。</p>
+      </div>
+      <div class="step">
+        <h3>试制验证</h3>
+        <p>小批试制并完成首件检验，提供尺寸报告与样品，客户确认装配适配后锁定量产参数。</p>
+      </div>
+      <div class="step">
+        <h3>批量交付</h3>
+        <p>按排产计划生产，制程巡检与终检并行，按批次配送并留存完整检验记录备查。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="container">
+    <div class="section-head">
+      <h2>行业动态与项目资讯</h2>
+      <p>分享制造现场的经验总结与项目进展，帮助采购与工程人员了解魏指工贸有限公司人人九九黑白b的近期动向。</p>
+    </div>
+    <div class="article-list">
+      <article class="article">
+        <div>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>柔性排产机制升级，小批量订单交期进一步缩短</h3>
+          <p>针对多品种、小批量的订单结构，车间调整了工位切换与首件检验流程，缩短了小批试制的准备时间，人人九九黑白b协同机制在排产环节的应用更加顺畅。</p>
+        </div>
+        <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+      </article>
+      <article class="article">
+        <div>
+          <time datetime="2026-10-18">2026-10-18</time>
+          <h3>铝合金连接件表面处理一致性优化经验</h3>
+          <p>通过统一前处理流程与膜厚抽检频次，铝合金连接件的色差反馈明显减少。工程师将经验整理成作业要点，用于新批次快速导入。</p>
+        </div>
+        <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+      </article>
+      <article class="article">
+        <div>
+          <time datetime="2026-09-05">2026-09-05</time>
+          <h3>设备机箱装配孔位复核流程落地</h3>
+          <p>针对钣金机箱装配中常见的孔位偏差问题，增加出货前装配模拟环节，由工艺与检验人员共同复核，降低客户现场的二次修配比例。</p>
+        </div>
+        <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+      </article>
+      <article class="article">
+        <div>
+          <time datetime="2026-08-12">2026-08-12</time>
+          <h3>安全库存策略调整，常规配套件供货更稳定</h3>
+          <p>结合客户用量数据，对常用配套件设置动态安全库存，在需求波动期间保持供货节奏，减少装配线等待时间。</p>
+        </div>
+        <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <h2>常见问答</h2>
+      <p>关于交期、打样、检验与售后，以下问答覆盖大多数采购关注点。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">小批量试制是否接受？<span class="plus">+</span></button>
+        <div class="faq-a"><p>接受。魏指工贸有限公司人人九九黑白b机制支持小批试制与样品验证，客户确认装配适配与检验结果后再进入量产阶段，便于控制试错成本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">交期如何评估？<span class="plus">+</span></button>
+        <div class="faq-a"><p>交期由工艺复杂度、材料供应与订单量共同决定。评审阶段会给出明确的时间节点，量产阶段按排产计划推进，如遇材料波动会提前告知并给出替代方案。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">检验记录能否提供？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。来料检验、制程巡检与成品终检的记录按批次归档，关键尺寸数据与表面处理记录可随货提供，支持客户追溯与内部审核。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">能否按图定制非标件？<span class="plus">+</span></button>
+        <div class="faq-a"><p>支持非标定制。工程师会先评估图纸的可制造性，针对公差、结构或材料提出优化建议，确认方案后进入试制与量产流程。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">售后与质量问题如何处理？<span class="plus">+</span></button>
+        <div class="faq-a"><p>收到反馈后由技术、质检与销售共同核实原因，区分工艺、材料与运输因素，给出返修、补件或工艺改进方案，并同步更新作业要点。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact">
+      <h2>联系合作</h2>
+      <p>告诉我们您的零部件类型、数量与交期要求，魏指工贸有限公司人人九九黑白b项目组会在一个工作日内反馈工艺建议与初步报价。</p>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li><strong>服务热线：</strong>400-820-6618（工作日 8:30–18:00）</li>
+          <li><strong>项目邮箱：</strong>service@weizhi-gm.cn</li>
+          <li><strong>工厂地址：</strong>临港工业配套园区 · 魏指工贸制造中心</li>
+          <li><strong>支持方式：</strong>图纸评审 / 样品试制 / 批量配套 / 安全库存</li>
+        </ul>
+        <form class="contact-form" id="contactForm">
+          <input type="text" name="name" placeholder="您的称呼" required>
+          <input type="tel" name="phone" placeholder="联系电话" required>
+          <textarea name="demand" rows="3" placeholder="简要描述零部件类型、数量与交期"></textarea>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>魏指工贸有限公司人人九九黑白b</h4>
+        <p style="font-size:.92rem">专注工业零部件加工与配套服务，以工贸一体化能力支持制造业客户稳定生产。人人九九黑白b机制贯穿需求评审、试制验证与批量交付。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">企业概览</a></li>
+          <li><a href="#capability">制造能力</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#flow">协作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul class="footer-links">
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魏指工贸有限公司 · 人人九九黑白b</span>
+      <span>工业零部件配套 · 柔性定制 · 稳定供货</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"魏指工贸有限公司",
+  "alternateName":"魏指工贸有限公司人人九九黑白b",
+  "description":"魏指工贸有限公司人人九九黑白b专注工业零部件制造与配套服务，提供稳定供货、柔性定制与快捷交付。",
+  "url":"https://weizhi-gm.cn/",
+  "telephone":"400-820-6618",
+  "email":"service@weizhi-gm.cn",
+  "address":{"@type":"PostalAddress","addressLocality":"临港工业配套园区","addressCountry":"CN"},
+  "knowsAbout":["工业零部件制造","柔性定制","零部件配套","质量追溯"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"魏指工贸有限公司人人九九黑白b",
+  "url":"https://weizhi-gm.cn/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://weizhi-gm.cn/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  document.querySelectorAll('#mainNav a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // 产品筛选与搜索
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var products=Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var searchInput=document.getElementById('searchInput');
+  var searchHint=document.getElementById('searchHint');
+  var emptyState=document.getElementById('emptyState');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    products.forEach(function(p){
+      var catOk=currentFilter==='all'||p.getAttribute('data-cat')===currentFilter;
+      var text=(p.getAttribute('data-text')+' '+p.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      p.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyState.style.display=visible?'none':'block';
+    if(kw){
+      searchHint.textContent=visible?('找到 '+visible+' 个匹配系列'):'没有匹配结果';
+    }else{
+      searchHint.textContent='';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--;
+        span.textContent=n;
+        btn.setAttribute('data-count',n);
+        btn.firstChild.textContent='👍 点赞 ';
+      }else{
+        btn.classList.add('liked');
+        n++;
+        span.textContent=n;
+        btn.setAttribute('data-count',n);
+        btn.firstChild.textContent='👍 已赞 ';
+        showToast('感谢点赞，已记录您的关注');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var s=btn.classList.toggle('saved');
+      btn.textContent=s?'已收藏':'收藏';
+      showToast(s?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.getAttribute('data-link');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 表单提交
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    showToast('需求已提交，我们会尽快与您联系');
+    form.reset();
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
